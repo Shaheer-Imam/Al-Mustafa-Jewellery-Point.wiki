@@ -1,53 +1,53 @@
-#Entities
-##Customer
-*id(pk)
-*Name
-*Address
-*Phone
-##User
-*id(pk)
-*type
-*email
-*user_name
-*password
-##Product
-*id(pk)
-*weight
-*unit_price
-##Order
-*id(pk)
-*order_product_id(fk)
-*customer_id(fk)
-*date
-*amount
-*rate
-##Order_product
-*id(pk)
-*order_id(fk)
-*product_id(fk)
-*quantity
-##Sales
-*id(pk)
-*customer_id(fk)
-*order_id(fk)
-##Supplier
-*id(pk)
-*Name
-##Invoice
-*id(pk)
-*order_product_id(fk)
-*supplier_id(fk)
-*amount
-*rate
-*date
-##khata
-*id(pk)
-*suplier_id(fk)
-*invoice_khata_id(fk)
-*balance
-*gold
-*rate
-##invoice_khata
-*id(pk)
-*invoice_id(fk)
-*khata_id(fk)
+# Entities
+## Customer
+* id(pk)
+* Name
+* Address
+* Phone
+## User
+* id(pk)
+* type
+* email
+* user_name
+* password
+## Product
+* id(pk)
+* weight
+* unit_price
+## Order
+* id(pk)
+* order_product_id(fk)
+* customer_id(fk)
+* date
+* amount
+* rate
+## Order_product
+* id(pk)
+* order_id(fk)
+* product_id(fk)
+* quantity
+## Sales
+* id(pk)
+* customer_id(fk)
+* order_id(fk)
+## Supplier
+* id(pk)
+* Name
+## Invoice
+* id(pk)
+* order_product_id(fk)
+* supplier_id(fk)
+* amount
+* rate
+* date
+## khata
+* id(pk)
+* suplier_id(fk)
+* invoice_khata_id(fk)
+* balance
+* gold
+* rate
+## invoice_khata
+* id(pk)
+* invoice_id(fk)
+* khata_id(fk)
