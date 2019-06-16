@@ -8,6 +8,7 @@
 * CREATE USER user_name IDENTIFIED BY password;
 * GRANT CONNECT TO user_name;
 * GRANT CREATE SESSION TO user_name;
+* GRANT CREATE TABLE TO user_name;
 * GRANT UNLIMITED TABLESPACE TO user_name;
 ### now you can check this user by connecting to it using the following command
 * conn
