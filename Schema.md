@@ -2,7 +2,6 @@
 ## Customer
 * id(pk)
 * Name
-* Address
 * Phone
 ## User
 * id(pk)
@@ -12,7 +11,12 @@
 * password
 ## Product
 * id(pk)
+* type
 * weight
+* carret
+* rate/gram
+* price of gold
+* others
 * unit_price
 ## Order
 * id(pk)
@@ -20,7 +24,6 @@
 * customer_id(fk)
 * date
 * amount
-* rate
 ## Order_product
 * id(pk)
 * order_id(fk)
@@ -33,21 +36,23 @@
 ## Supplier
 * id(pk)
 * Name
+* Phone number
 ## Invoice
 * id(pk)
 * order_product_id(fk)
 * supplier_id(fk)
 * amount
 * rate
+* others
 * date
-## khata
+## account
 * id(pk)
 * suplier_id(fk)
 * invoice_khata_id(fk)
 * balance
 * gold
 * rate
-## invoice_khata
+## invoice_account
 * id(pk)
 * invoice_id(fk)
 * khata_id(fk)
