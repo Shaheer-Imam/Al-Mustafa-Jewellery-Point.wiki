@@ -57,4 +57,4 @@
 ## invoice_account
 * id(pk)
 * invoice_id(fk)
-* khata_id(fk)
+* account_id(fk)
