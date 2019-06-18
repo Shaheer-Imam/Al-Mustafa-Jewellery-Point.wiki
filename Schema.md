@@ -20,7 +20,6 @@
 * unit_price
 ## Order
 * id(pk)
-* order_product_id(fk)
 * customer_id(fk)
 * date
 * amount
@@ -39,16 +38,19 @@
 * Phone number
 ## Invoice
 * id(pk)
-* order_product_id(fk)
 * supplier_id(fk)
 * amount
 * rate
 * others
 * date
+## Invoice_product
+* id(pk)
+* product_id(fk)
+* invoice_id(fk)
+* quantity
 ## account
 * id(pk)
 * suplier_id(fk)
-* invoice_khata_id(fk)
 * balance
 * gold
 * rate
