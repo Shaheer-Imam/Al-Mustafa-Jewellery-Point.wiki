@@ -32,10 +32,9 @@
 ## Sales
 * id(pk)
 * customer_id(fk)
-## customer_sales
-* id(pk)
-* sales_id(fk)
-* customer_id(fk)
+## sales_order
+* sales_id(fk)(ck)
+* order_id(fk)(ck)
 ## Supplier
 * id(pk)
 * Name
