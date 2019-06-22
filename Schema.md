@@ -21,7 +21,6 @@
 ## Order
 * id(pk)
 * customer_id(fk)
-* quantity
 * date
 * amount
 ## Order_product
